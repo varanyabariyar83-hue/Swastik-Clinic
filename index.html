@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swastik Clinic — Dr. Lokendra Kumar | General & Laparoscopic Surgeon | Greater Noida</title>
+<meta name="description" content="Swastik Clinic — Dr. Lokendra Kumar, General & Laparoscopic Surgeon. Shop 17, ACE Platinum, Zeta I, Greater Noida. Call 085109 75444. Evening OPD 6–8:30 PM daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ── TOKENS ── */
+:root {
+  --teal:    #0e6b74;
+  --teal-d:  #094f57;
+  --teal-l:  #1a8f9a;
+  --teal-xl: #d0eef0;
+  --amber:   #d97706;
+  --amber-l: #f59e0b;
+  --amber-xl:#fef3c7;
+  --slate:   #0f2334;
+  --slate-m: #1e3a50;
+  --white:   #ffffff;
+  --off:     #f8fafc;
+  --stone:   #f1f5f4;
+  --text:    #1a2e3b;
+  --mid:     #4a6274;
+  --soft:    #8da5b3;
+  --line:    rgba(14,107,116,0.12);
+  --line-d:  rgba(14,107,116,0.22);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;}
+h1,h2,h3,h4{font-family:'Libre Baskerville',serif;}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(255,255,255,0.97);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line-d);
+  padding:0 2rem;
+}
+.nav-inner{
+  max-width:1240px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:68px;
+}
+.nav-logo{text-decoration:none;display:flex;align-items:center;gap:.75rem;}
+.logo-mark{
+  width:40px;height:40px;background:var(--teal);border-radius:8px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.logo-mark svg{width:22px;height:22px;stroke:white;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.logo-words{}
+.logo-clinic{font-family:'Libre Baskerville',serif;font-size:.98rem;color:var(--slate);line-height:1.1;}
+.logo-doc{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-top:1px;}
+.nav-links{display:flex;align-items:center;gap:.1rem;list-style:none;}
+.nav-links a{
+  padding:.42rem .82rem;text-decoration:none;
+  font-size:.78rem;font-weight:500;letter-spacing:.03em;
+  color:var(--mid);border-radius:5px;transition:all .2s;
+}
+.nav-links a:hover{color:var(--teal);background:rgba(14,107,116,.07);}
+.nav-cta{
+  background:var(--teal)!important;color:white!important;
+  padding:.45rem 1.2rem!important;border-radius:5px!important;
+  font-weight:600!important;
+}
+.nav-cta:hover{background:var(--teal-d)!important;transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:4px;cursor:pointer;background:none;border:none;padding:3px;}
+.hamburger span{width:20px;height:1.8px;background:var(--text);display:block;transition:all .3s;border-radius:2px;}
+
+/* ── HERO ── */
+#hero{
+  min-height:100vh;
+  background:var(--slate);
+  padding-top:68px;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+}
+/* Geometric surgical precision pattern */
+.hero-geo{
+  position:absolute;inset:0;pointer-events:none;overflow:hidden;
+}
+.hero-geo svg{position:absolute;width:100%;height:100%;}
+
+.hero-inner{
+  max-width:1240px;margin:0 auto;padding:5rem 2rem;
+  display:grid;grid-template-columns:1fr 460px;
+  gap:4rem;align-items:center;
+  position:relative;z-index:2;width:100%;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.55rem;
+  background:rgba(14,107,116,.18);border:1px solid rgba(14,107,116,.35);
+  padding:.32rem .95rem;border-radius:100px;
+  font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--teal-xl);
+  margin-bottom:1.6rem;
+}
+.htag-dot{width:6px;height:6px;background:var(--teal-l);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+.hero-h1{
+  font-size:clamp(2.6rem,5vw,4.4rem);
+  font-weight:700;color:white;line-height:1.07;
+  margin-bottom:1rem;letter-spacing:-.02em;
+}
+.hero-h1 em{font-style:italic;color:var(--teal-l);}
+.hero-h1 .dr-name{
+  display:block;
+  font-size:clamp(1.5rem,3vw,2.1rem);
+  font-weight:400;font-style:italic;
+  color:rgba(255,255,255,.55);
+  margin-bottom:.5rem;letter-spacing:0;
+}
+.hero-rule{
+  width:56px;height:3px;
+  background:linear-gradient(90deg,var(--teal-l),var(--amber-l));
+  margin-bottom:1.5rem;border-radius:2px;
+}
+.hero-desc{
+  font-size:.97rem;color:rgba(255,255,255,.55);
+  line-height:1.9;max-width:480px;margin-bottom:2.4rem;font-weight:300;
+}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3.2rem;}
+.btn-primary{
+  background:var(--teal);color:white;
+  padding:.85rem 1.9rem;text-decoration:none;
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  border-radius:6px;transition:all .3s;display:inline-flex;align-items:center;gap:.5rem;
+  box-shadow:0 4px 20px rgba(14,107,116,.4);
+}
+.btn-primary:hover{background:var(--teal-l);transform:translateY(-2px);box-shadow:0 8px 28px rgba(14,107,116,.45);}
+.btn-ghost{
+  border:1.5px solid rgba(255,255,255,.25);color:rgba(255,255,255,.8);
+  padding:.85rem 1.9rem;text-decoration:none;
+  font-size:.8rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  border-radius:6px;transition:all .3s;
+}
+.btn-ghost:hover{border-color:var(--teal-l);color:var(--teal-xl);}
+
+.hero-stats{
+  display:flex;gap:2.5rem;
+  padding-top:2.2rem;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+.stat-n{
+  font-family:'Libre Baskerville',serif;
+  font-size:2.1rem;font-weight:700;color:white;line-height:1;
+}
+.stat-n span{color:var(--teal-l);}
+.stat-l{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:4px;}
+
+/* Hero card */
+.hero-card{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:14px;padding:2.2rem;
+  backdrop-filter:blur(8px);
+}
+.hcard-header{display:flex;align-items:center;gap:.8rem;margin-bottom:1.6rem;}
+.hcard-icon{
+  width:44px;height:44px;background:var(--teal);border-radius:10px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.hcard-icon svg{width:23px;height:23px;stroke:white;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.hcard-title{font-family:'Libre Baskerville',serif;font-size:1.1rem;color:white;}
+.hcard-sub{font-size:.73rem;color:rgba(255,255,255,.4);margin-top:1px;}
+.hcard-list{display:flex;flex-direction:column;gap:.48rem;margin-bottom:1.6rem;}
+.hcl-item{
+  display:flex;align-items:center;gap:.75rem;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
+  padding:.6rem .9rem;border-radius:7px;
+  font-size:.81rem;color:rgba(255,255,255,.7);transition:border-color .2s;
+}
+.hcl-item:hover{border-color:rgba(14,107,116,.4);}
+.hcl-dot{width:7px;height:7px;background:var(--teal-l);border-radius:50%;flex-shrink:0;}
+
+/* Hours badge in card */
+.hours-badge{
+  background:rgba(217,119,6,.1);border:1px solid rgba(217,119,6,.3);
+  border-radius:8px;padding:1rem 1.1rem;
+  display:flex;align-items:center;gap:.85rem;
+}
+.hb-icon{width:36px;height:36px;background:rgba(217,119,6,.15);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.hb-icon svg{width:18px;height:18px;stroke:var(--amber-l);fill:none;stroke-width:1.8;stroke-linecap:round;}
+.hb-label{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-l);font-weight:700;}
+.hb-time{font-size:.82rem;color:rgba(255,255,255,.5);margin-top:2px;}
+
+/* ── STRIP ── */
+.strip{
+  background:var(--teal);padding:.75rem 0;overflow:hidden;
+}
+.strip-track{
+  display:flex;gap:2rem;animation:strip 28s linear infinite;width:max-content;
+}
+@keyframes strip{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.strip-item{
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+  font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75);
+}
+.strip-item::before{content:'✦';font-size:.45rem;color:rgba(255,255,255,.4);}
+
+/* ── SECTIONS ── */
+section{padding:5.5rem 2rem;}
+.si{max-width:1240px;margin:0 auto;}
+.eyebrow{display:flex;align-items:center;gap:.75rem;margin-bottom:.65rem;}
+.eyebrow::before{content:'';width:30px;height:2px;background:var(--teal);}
+.eyebrow span{font-size:.67rem;color:var(--teal);letter-spacing:.18em;text-transform:uppercase;font-weight:700;}
+.sec-title{font-size:clamp(1.85rem,3.5vw,2.75rem);color:var(--slate);line-height:1.18;}
+.sec-title em{color:var(--teal);font-style:italic;}
+.sec-title.inv{color:white;}
+.sec-title.inv em{color:var(--teal-xl);}
+
+/* ── ABOUT ── */
+#about{background:var(--off);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5.5rem;align-items:start;}
+
+/* Doctor profile card */
+.dr-profile{
+  background:white;border-radius:14px;
+  border:1px solid var(--line-d);
+  overflow:hidden;
+  box-shadow:0 4px 24px rgba(14,107,116,.06);
+}
+.dr-profile-top{
+  background:linear-gradient(140deg,var(--teal-d),var(--slate-m));
+  padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;
+}
+.dr-profile-top::before{
+  content:'';position:absolute;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.04);top:-60px;right:-60px;
+}
+.dr-avatar{
+  width:80px;height:80px;border-radius:50%;
+  border:3px solid rgba(255,255,255,.2);
+  background:linear-gradient(135deg,var(--teal-l),var(--teal-d));
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:1.2rem;
+}
+.dr-avatar svg{width:44px;height:44px;stroke:rgba(255,255,255,.85);fill:none;stroke-width:1.4;stroke-linecap:round;}
+.dr-profile-top h3{font-size:1.45rem;color:white;font-weight:700;margin-bottom:.15rem;}
+.dr-profile-top .dr-qual{font-size:.75rem;color:rgba(255,255,255,.55);letter-spacing:.06em;margin-bottom:.35rem;}
+.dr-profile-top .dr-spec{
+  display:inline-block;
+  background:rgba(14,107,116,.4);border:1px solid rgba(14,107,116,.6);
+  color:var(--teal-xl);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+  padding:.24rem .75rem;border-radius:100px;
+}
+.dr-profile-body{padding:1.75rem 2rem;}
+.dr-profile-body p{font-size:.9rem;color:var(--mid);line-height:1.85;margin-bottom:1rem;}
+.dr-creds{display:flex;flex-direction:column;gap:.55rem;margin-top:1.25rem;}
+.dr-cred{
+  display:flex;align-items:flex-start;gap:.65rem;
+  padding:.7rem .9rem;background:var(--stone);border-radius:7px;
+  border-left:3px solid var(--teal);
+}
+.dr-cred svg{width:15px;height:15px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;flex-shrink:0;margin-top:1px;}
+.dr-cred span{font-size:.8rem;color:var(--text);line-height:1.5;}
+
+/* About text */
+.about-text .sec-title{margin-bottom:1.5rem;}
+.about-text p{font-size:.95rem;color:var(--mid);line-height:1.9;margin-bottom:1.1rem;}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2rem;}
+.ap{
+  background:white;border:1px solid var(--line);border-radius:9px;
+  padding:1.1rem;transition:all .25s;cursor:default;
+}
+.ap:hover{border-color:var(--line-d);box-shadow:0 4px 16px rgba(14,107,116,.07);}
+.ap-icon{width:32px;height:32px;background:var(--teal-xl);border-radius:7px;display:flex;align-items:center;justify-content:center;margin-bottom:.55rem;}
+.ap-icon svg{width:16px;height:16px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;}
+.ap h5{font-family:'Libre Baskerville',serif;font-size:.9rem;color:var(--slate);margin-bottom:.2rem;}
+.ap p{font-size:.75rem;color:var(--soft);line-height:1.55;}
+
+/* ── PROCEDURES ── */
+#procedures{background:var(--slate);}
+.proc-intro{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3.5rem;flex-wrap:wrap;gap:1.5rem;}
+.proc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.proc-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:12px;padding:1.9rem 1.6rem;
+  transition:all .3s;position:relative;overflow:hidden;
+}
+.proc-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--teal),var(--teal-l));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.proc-card:hover{background:rgba(14,107,116,.08);border-color:rgba(14,107,116,.25);transform:translateY(-4px);}
+.proc-card:hover::before{transform:scaleX(1);}
+.proc-icon{
+  width:48px;height:48px;
+  background:rgba(14,107,116,.15);border:1px solid rgba(14,107,116,.25);
+  border-radius:12px;display:flex;align-items:center;justify-content:center;
+  margin-bottom:1.1rem;transition:all .3s;
+}
+.proc-card:hover .proc-icon{background:var(--teal);border-color:var(--teal);}
+.proc-icon svg{width:24px;height:24px;stroke:var(--teal-l);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s;}
+.proc-card:hover .proc-icon svg{stroke:white;}
+.proc-card h3{font-size:1.05rem;color:white;margin-bottom:.5rem;font-weight:700;}
+.proc-card p{font-size:.8rem;color:rgba(255,255,255,.42);line-height:1.75;}
+.proc-tag{
+  display:inline-block;margin-top:.9rem;
+  background:rgba(14,107,116,.15);color:rgba(26,143,154,.9);
+  padding:.2rem .65rem;border-radius:100px;font-size:.68rem;letter-spacing:.05em;
+}
+
+/* ── CONDITIONS ── */
+#conditions{background:white;}
+.cond-intro{margin-bottom:3rem;}
+.cond-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;}
+.cond-pill{
+  display:flex;align-items:center;gap:.65rem;
+  background:var(--off);border:1px solid var(--line);
+  border-radius:8px;padding:.9rem 1rem;
+  transition:all .25s;cursor:default;
+}
+.cond-pill:hover{background:var(--teal-xl);border-color:rgba(14,107,116,.25);}
+.cp-icon{width:26px;height:26px;background:var(--teal-xl);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .25s;}
+.cond-pill:hover .cp-icon{background:var(--teal);}
+.cp-icon svg{width:13px;height:13px;stroke:var(--teal);fill:none;stroke-width:2.2;stroke-linecap:round;transition:stroke .25s;}
+.cond-pill:hover .cp-icon svg{stroke:white;}
+.cond-pill span{font-size:.82rem;font-weight:600;color:var(--text);}
+
+/* ── WHY LAPAROSCOPIC ── */
+#why{background:var(--stone);}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.why-visual{position:relative;}
+.why-graphic{
+  background:linear-gradient(135deg,var(--teal-d),var(--slate));
+  border-radius:16px;padding:3rem 2.5rem;
+  border:1px solid rgba(14,107,116,.2);
+  position:relative;overflow:hidden;
+}
+.why-graphic::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(14,107,116,.25) 0%,transparent 60%);
+}
+.wg-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:5rem;font-weight:700;
+  color:rgba(255,255,255,.06);line-height:1;
+  margin-bottom:-.5rem;
+}
+.why-points{display:flex;flex-direction:column;gap:.85rem;position:relative;z-index:1;}
+.wp{
+  display:flex;align-items:flex-start;gap:.9rem;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:9px;padding:1.1rem;transition:all .25s;
+}
+.wp:hover{background:rgba(14,107,116,.15);border-color:rgba(14,107,116,.3);}
+.wp-n{
+  font-family:'Libre Baskerville',serif;
+  font-size:1.4rem;color:rgba(14,107,116,.5);
+  line-height:1;flex-shrink:0;width:26px;
+}
+.wp h4{font-size:.88rem;color:white;margin-bottom:.18rem;font-weight:700;}
+.wp p{font-size:.77rem;color:rgba(255,255,255,.42);line-height:1.55;}
+
+.why-content .sec-title{margin-bottom:1.25rem;}
+.why-content > p{font-size:.95rem;color:var(--mid);line-height:1.9;margin-bottom:1.75rem;}
+.why-checks{display:flex;flex-direction:column;gap:.6rem;}
+.wc-row{
+  display:flex;align-items:center;gap:.8rem;
+  padding:.8rem 1.1rem;background:white;
+  border:1px solid var(--line);border-radius:8px;transition:all .25s;
+}
+.wc-row:hover{border-color:var(--line-d);transform:translateX(4px);box-shadow:0 2px 12px rgba(14,107,116,.06);}
+.wc-check{width:20px;height:20px;background:var(--teal-xl);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.wc-check svg{width:11px;height:11px;stroke:var(--teal);fill:none;stroke-width:2.5;stroke-linecap:round;}
+.wc-row span{font-size:.84rem;color:var(--text);font-weight:600;}
+
+/* ── VISIT ── */
+#visit{background:var(--slate);}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;}
+
+.visit-block{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:2.25rem;
+}
+.vb-title{
+  font-size:1.2rem;color:white;
+  margin-bottom:1.5rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.vb-title svg{width:20px;height:20px;stroke:var(--teal-l);fill:none;stroke-width:1.8;stroke-linecap:round;}
+
+/* Compact hours */
+.hours-group{display:flex;flex-direction:column;gap:1rem;}
+.hg-row{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+  border-radius:9px;padding:1.2rem 1.4rem;
+  display:flex;align-items:center;gap:1.2rem;
+  transition:border-color .2s;
+}
+.hg-row:hover{border-color:rgba(14,107,116,.3);}
+.hg-row.sunday{border-color:rgba(217,119,6,.25);background:rgba(217,119,6,.06);}
+.hg-days{display:flex;gap:.3rem;flex-wrap:wrap;}
+.day-chip{
+  font-size:.68rem;font-weight:700;letter-spacing:.04em;
+  padding:.22rem .6rem;border-radius:100px;
+  background:rgba(14,107,116,.18);color:rgba(26,143,154,.95);
+  border:1px solid rgba(14,107,116,.3);
+}
+.day-chip.sun{background:rgba(217,119,6,.15);color:var(--amber-l);border-color:rgba(217,119,6,.3);}
+.hg-divider{width:1px;height:40px;background:rgba(255,255,255,.08);flex-shrink:0;}
+.hg-time{}
+.hg-time-main{font-family:'Libre Baskerville',serif;font-size:1.1rem;color:white;font-weight:700;}
+.hg-time-sub{font-size:.72rem;color:rgba(255,255,255,.38);margin-top:2px;}
+.hours-note{
+  margin-top:1.1rem;padding:.8rem 1rem;
+  background:rgba(14,107,116,.08);border:1px solid rgba(14,107,116,.18);
+  border-radius:7px;font-size:.78rem;color:rgba(255,255,255,.45);line-height:1.6;
+}
+
+/* Location block */
+.loc-rows{display:flex;flex-direction:column;gap:.9rem;margin-bottom:1.6rem;}
+.loc-row{display:flex;align-items:flex-start;gap:.75rem;}
+.loc-row svg{width:16px;height:16px;stroke:var(--teal-l);fill:none;stroke-width:2;stroke-linecap:round;flex-shrink:0;margin-top:2px;}
+.loc-row span{font-size:.88rem;color:rgba(255,255,255,.6);line-height:1.65;}
+.loc-row a{color:var(--teal-xl);text-decoration:none;font-weight:600;}
+.loc-row a:hover{color:white;}
+.loc-row strong{color:white;}
+
+/* Map card */
+.map-card{
+  display:block;text-decoration:none;
+  border-radius:10px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.1);
+  transition:all .3s;
+}
+.map-card:hover{border-color:rgba(14,107,116,.5);transform:translateY(-2px);box-shadow:0 12px 32px rgba(0,0,0,.3);}
+.map-card svg{width:100%;display:block;}
+.map-footer{
+  background:var(--teal);padding:.85rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.map-footer span{font-size:.78rem;font-weight:700;letter-spacing:.05em;color:white;display:flex;align-items:center;gap:.5rem;}
+.map-footer span svg{width:15px;height:15px;stroke:white;fill:none;stroke-width:2;stroke-linecap:round;}
+.map-footer em{font-style:normal;font-size:.7rem;color:rgba(255,255,255,.6);}
+
+/* ── TESTIMONIALS ── */
+#testimonials{background:var(--off);}
+.testi-head{margin-bottom:3.5rem;}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.tc{
+  background:white;border:1px solid var(--line);border-radius:12px;
+  padding:2rem;transition:all .3s;
+}
+.tc:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(14,107,116,.08);border-color:var(--line-d);}
+.tc-stars{display:flex;gap:3px;margin-bottom:.9rem;}
+.tc-stars span{color:var(--amber);font-size:.88rem;}
+.tc p{font-size:.87rem;color:var(--mid);line-height:1.85;margin-bottom:1.4rem;font-style:italic;}
+.tc-author{display:flex;align-items:center;gap:.75rem;}
+.tc-av{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--teal),var(--teal-d));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Libre Baskerville',serif;font-size:.92rem;color:white;font-weight:700;flex-shrink:0;
+}
+.tc-name{font-size:.87rem;font-weight:700;color:var(--slate);}
+.tc-loc{font-size:.73rem;color:var(--soft);}
+.tc-tag{
+  display:inline-block;margin-top:.25rem;
+  background:var(--teal-xl);color:var(--teal);
+  padding:.15rem .55rem;border-radius:100px;font-size:.67rem;font-weight:700;letter-spacing:.05em;
+}
+
+/* ── CTA ── */
+#cta{
+  background:linear-gradient(135deg,var(--teal-d) 0%,var(--teal) 50%,var(--teal-l) 100%);
+  padding:5.5rem 2rem;text-align:center;position:relative;overflow:hidden;
+}
+#cta::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 110%,rgba(255,255,255,.07) 0%,transparent 60%);
+}
+.cta-in{max-width:640px;margin:0 auto;position:relative;z-index:2;}
+.cta-in h2{font-size:clamp(2rem,4vw,3rem);color:white;margin-bottom:1rem;font-weight:700;}
+.cta-in p{font-size:.97rem;color:rgba(255,255,255,.7);line-height:1.85;margin-bottom:2.4rem;}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn-white{
+  background:white;color:var(--teal-d);
+  padding:.9rem 2rem;text-decoration:none;
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  border-radius:6px;transition:all .3s;display:inline-flex;align-items:center;gap:.5rem;
+  box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+.btn-white:hover{background:var(--off);transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.2);}
+.btn-outline-w{
+  border:2px solid rgba(255,255,255,.45);color:white;
+  padding:.9rem 2rem;text-decoration:none;
+  font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  border-radius:6px;transition:all .3s;
+}
+.btn-outline-w:hover{border-color:white;background:rgba(255,255,255,.1);}
+
+/* ── FOOTER ── */
+footer{background:var(--slate);padding:3.5rem 2rem 2rem;border-top:1px solid rgba(255,255,255,.06);}
+.footer-in{max-width:1240px;margin:0 auto;}
+.footer-top{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3.5rem;
+  padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:2rem;
+}
+.footer-brand .fb-logo{display:flex;align-items:center;gap:.7rem;margin-bottom:1rem;}
+.fb-mark{width:36px;height:36px;background:var(--teal);border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fb-mark svg{width:20px;height:20px;stroke:white;fill:none;stroke-width:1.8;stroke-linecap:round;}
+.fb-n{font-family:'Libre Baskerville',serif;font-size:1rem;color:white;}
+.fb-s{font-size:.6rem;letter-spacing:.14em;color:var(--teal-l);text-transform:uppercase;margin-top:1px;}
+.footer-brand p{font-size:.82rem;color:rgba(255,255,255,.35);line-height:1.75;}
+.footer-col h4{font-size:.64rem;color:rgba(255,255,255,.3);letter-spacing:.16em;text-transform:uppercase;margin-bottom:1rem;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.48rem;}
+.footer-links a{font-size:.82rem;color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:var(--teal-l);}
+.fci{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.7rem;}
+.fci svg{width:14px;height:14px;stroke:var(--teal-l);fill:none;stroke-width:1.9;stroke-linecap:round;flex-shrink:0;margin-top:2px;}
+.fci span{font-size:.8rem;color:rgba(255,255,255,.4);line-height:1.6;}
+.footer-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;}
+.footer-bot p{font-size:.72rem;color:rgba(255,255,255,.2);}
+
+/* ── FLOATING ── */
+.floating-btns{position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:9997;display:flex;gap:.7rem;}
+.fb-btn{
+  display:flex;align-items:center;gap:.55rem;
+  padding:.72rem 1.5rem;border-radius:50px;
+  text-decoration:none;font-size:.79rem;font-weight:700;
+  white-space:nowrap;transition:all .3s;position:relative;overflow:hidden;
+}
+.fb-btn::after{
+  content:'';position:absolute;top:0;left:-75%;width:50%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);
+  transform:skewX(-20deg);transition:left .5s;
+}
+.fb-btn:hover::after{left:140%;}
+.fb-btn:hover{transform:translateY(-3px);}
+.fb-btn svg{width:16px;height:16px;flex-shrink:0;}
+.fbc-call{background:linear-gradient(135deg,var(--teal),var(--teal-d));color:white;box-shadow:0 6px 20px rgba(14,107,116,.5);}
+.fbc-call svg{stroke:white;fill:none;stroke-width:2.2;stroke-linecap:round;}
+.fbc-wa{background:linear-gradient(135deg,#25d366,#128c7e);color:white;box-shadow:0 6px 20px rgba(37,211,102,.4);}
+.fbc-wa svg{fill:white;}
+
+/* ── ANIMATIONS ── */
+.fu{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;}
+.fu.vis{opacity:1;transform:translateY(0);}
+.fu.d1{transition-delay:.1s;}.fu.d2{transition-delay:.2s;}.fu.d3{transition-delay:.3s;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .proc-grid{grid-template-columns:repeat(2,1fr);}
+  .cond-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-top{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .hero-inner,.about-grid,.why-grid,.visit-grid{grid-template-columns:1fr;gap:2.5rem;}
+  .hero-card{display:none;}
+  .dr-profile,.why-graphic{display:none;}
+  .testi-grid{grid-template-columns:1fr;}
+  .proc-grid{grid-template-columns:1fr;}
+  .cond-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-stats{gap:1.5rem;}
+  .about-pillars{grid-template-columns:1fr;}
+  .nav-links{display:none;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:rgba(255,255,255,.98);backdrop-filter:blur(12px);padding:1rem;border-bottom:1px solid var(--line-d);}
+  .nav-links.open{display:flex;}
+  .hamburger{display:flex;}
+  .footer-top{grid-template-columns:1fr;}
+}
+@media(max-width:480px){
+  section{padding:4rem 1.25rem;}
+  .cond-grid{grid-template-columns:1fr;}
+  .floating-btns{gap:.5rem;bottom:1rem;}
+  .fb-btn{padding:.62rem 1.1rem;font-size:.74rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24">
+          <!-- Scalpel + cross -->
+          <path d="M5 19L14 6"/>
+          <path d="M14 6L17 9"/>
+          <path d="M10 14L12 12"/>
+          <line x1="18" y1="5" x2="20" y2="3"/>
+          <path d="M11 9L7 13"/>
+        </svg>
+      </div>
+      <div class="logo-words">
+        <div class="logo-clinic">Swastik Clinic</div>
+        <div class="logo-doc">Dr. Lokendra Kumar</div>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#procedures">Procedures</a></li>
+      <li><a href="#conditions">Conditions</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="tel:08510975444" class="nav-cta">Call Now</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <!-- Geometric background -->
+  <div class="hero-geo">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <!-- Subtle crosshatch grid -->
+      <defs>
+        <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+          <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(14,107,116,0.07)" stroke-width="0.8"/>
+        </pattern>
+        <radialGradient id="heroRad" cx="70%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="rgba(14,107,116,0.18)"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#grid)"/>
+      <rect width="1440" height="900" fill="url(#heroRad)"/>
+      <!-- Large circle outline -->
+      <circle cx="1100" cy="450" r="380" fill="none" stroke="rgba(14,107,116,0.08)" stroke-width="1"/>
+      <circle cx="1100" cy="450" r="300" fill="none" stroke="rgba(14,107,116,0.06)" stroke-width="1"/>
+      <circle cx="1100" cy="450" r="220" fill="none" stroke="rgba(14,107,116,0.05)" stroke-width="0.8"/>
+      <!-- Cross hair lines -->
+      <line x1="1100" y1="0" x2="1100" y2="900" stroke="rgba(14,107,116,0.05)" stroke-width="1"/>
+      <line x1="700" y1="450" x2="1440" y2="450" stroke="rgba(14,107,116,0.05)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag"><span class="htag-dot"></span>Greater Noida's Trusted Surgeon</div>
+      <h1 class="hero-h1">
+        <span class="dr-name">Dr. Lokendra Kumar</span>
+        Expert Surgical<br>
+        <em>Precision.</em> Total<br>Care.
+      </h1>
+      <div class="hero-rule"></div>
+      <p class="hero-desc">
+        General & Laparoscopic Surgeon at Swastik Clinic, ACE Platinum, Zeta I — delivering advanced minimally invasive surgery with compassionate, patient-first care for Greater Noida and nearby areas.
+      </p>
+      <div class="hero-btns">
+        <a href="tel:08510975444" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+          085109 75444
+        </a>
+        <a href="#procedures" class="btn-ghost">Our Procedures</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-n">1000<span>+</span></div><div class="stat-l">Surgeries Done</div></div>
+        <div><div class="stat-n">15<span>+</span></div><div class="stat-l">Years Experience</div></div>
+        <div><div class="stat-n">4.9<span>★</span></div><div class="stat-l">Patient Rating</div></div>
+      </div>
+    </div>
+
+    <!-- Hero card -->
+    <div class="hero-card fu">
+      <div class="hcard-header">
+        <div class="hcard-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-4"/>
+            <rect x="9" y="1" width="6" height="4" rx="1"/>
+            <path d="M9 12h6M12 9v6"/>
+          </svg>
+        </div>
+        <div>
+          <div class="hcard-title">Surgical Expertise</div>
+          <div class="hcard-sub">General &amp; Laparoscopic Surgery</div>
+        </div>
+      </div>
+      <div class="hcard-list">
+        <div class="hcl-item"><span class="hcl-dot"></span>Laparoscopic Cholecystectomy</div>
+        <div class="hcl-item"><span class="hcl-dot"></span>Appendectomy &amp; Hernia Repair</div>
+        <div class="hcl-item"><span class="hcl-dot"></span>Piles, Fissure &amp; Fistula Surgery</div>
+        <div class="hcl-item"><span class="hcl-dot"></span>Thyroid &amp; Breast Surgery</div>
+        <div class="hcl-item"><span class="hcl-dot"></span>Abdominal &amp; Trauma Surgery</div>
+      </div>
+      <div class="hours-badge">
+        <div class="hb-icon">
+          <svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="7"/><path d="M9 5.5V9l2.5 2"/></svg>
+        </div>
+        <div>
+          <div class="hb-label">Evening OPD</div>
+          <div class="hb-time">Mon–Sat: 6:00–8:30 PM &nbsp;·&nbsp; Sun: 11 AM–1 PM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-track">
+    <span class="strip-item">Laparoscopic Surgery</span>
+    <span class="strip-item">Gallbladder Removal</span>
+    <span class="strip-item">Hernia Repair</span>
+    <span class="strip-item">Appendectomy</span>
+    <span class="strip-item">Piles & Fissure</span>
+    <span class="strip-item">Thyroid Surgery</span>
+    <span class="strip-item">Breast Surgery</span>
+    <span class="strip-item">Abdominal Surgery</span>
+    <span class="strip-item">Trauma Surgery</span>
+    <span class="strip-item">Minor Procedures</span>
+    <span class="strip-item">Zeta I, Greater Noida</span>
+    <span class="strip-item">Laparoscopic Surgery</span>
+    <span class="strip-item">Gallbladder Removal</span>
+    <span class="strip-item">Hernia Repair</span>
+    <span class="strip-item">Appendectomy</span>
+    <span class="strip-item">Piles & Fissure</span>
+    <span class="strip-item">Thyroid Surgery</span>
+    <span class="strip-item">Breast Surgery</span>
+    <span class="strip-item">Abdominal Surgery</span>
+    <span class="strip-item">Trauma Surgery</span>
+    <span class="strip-item">Minor Procedures</span>
+    <span class="strip-item">Zeta I, Greater Noida</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="si">
+    <div class="about-grid">
+      <!-- Doctor profile -->
+      <div class="dr-profile fu">
+        <div class="dr-profile-top">
+          <div class="dr-avatar">
+            <svg viewBox="0 0 44 44"><circle cx="22" cy="16" r="8"/><path d="M8 40c0-7.7 6.3-14 14-14s14 6.3 14 14"/></svg>
+          </div>
+          <h3>Dr. Lokendra Kumar</h3>
+          <p class="dr-qual">MBBS, MS (General Surgery)</p>
+          <span class="dr-spec">General &amp; Laparoscopic Surgeon</span>
+        </div>
+        <div class="dr-profile-body">
+          <p>Dr. Lokendra Kumar is a skilled and compassionate general and laparoscopic surgeon with extensive experience in advanced minimally invasive procedures. He is committed to providing the highest standard of surgical care to patients across Greater Noida and surrounding areas.</p>
+          <div class="dr-creds">
+            <div class="dr-cred">
+              <svg viewBox="0 0 15 15"><rect x="1.5" y="2" width="12" height="11" rx="2"/><path d="M5 7.5L7 9.5L10 6"/></svg>
+              <span>Advanced training in Laparoscopic Surgery</span>
+            </div>
+            <div class="dr-cred">
+              <svg viewBox="0 0 15 15"><rect x="1.5" y="2" width="12" height="11" rx="2"/><path d="M5 7.5L7 9.5L10 6"/></svg>
+              <span>1000+ successful surgical procedures</span>
+            </div>
+            <div class="dr-cred">
+              <svg viewBox="0 0 15 15"><rect x="1.5" y="2" width="12" height="11" rx="2"/><path d="M5 7.5L7 9.5L10 6"/></svg>
+              <span>15+ years of surgical experience</span>
+            </div>
+            <div class="dr-cred">
+              <svg viewBox="0 0 15 15"><rect x="1.5" y="2" width="12" height="11" rx="2"/><path d="M5 7.5L7 9.5L10 6"/></svg>
+              <span>Serving Greater Noida &amp; nearby areas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text fu d1">
+        <div class="eyebrow"><span>About the Clinic</span></div>
+        <h2 class="sec-title">Trusted Surgery.<br><em>Minimal Invasiveness.</em><br>Faster Recovery.</h2>
+        <br>
+        <p>Swastik Clinic is a dedicated general and laparoscopic surgery practice in the heart of Zeta I, Greater Noida — founded on the belief that every patient deserves expert surgical care delivered with warmth and transparency.</p>
+        <p>Dr. Lokendra Kumar combines advanced surgical technique with a deeply patient-first approach. Using laparoscopic (keyhole) methods wherever possible, he ensures smaller incisions, reduced pain, and significantly faster return to daily life for his patients.</p>
+        <p>From routine procedures to complex abdominal surgery, Swastik Clinic is equipped to manage the full spectrum of general surgical conditions — all under one trusted roof.</p>
+        <div class="about-pillars">
+          <div class="ap">
+            <div class="ap-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5 8L7 10L11 6"/></svg></div>
+            <h5>Minimally Invasive</h5><p>Keyhole surgery wherever possible — smaller cuts, less pain, faster healing.</p>
+          </div>
+          <div class="ap">
+            <div class="ap-icon"><svg viewBox="0 0 16 16"><path d="M3 8L6 11L13 4"/></svg></div>
+            <h5>Proven Outcomes</h5><p>1000+ surgeries with excellent results and high patient satisfaction.</p>
+          </div>
+          <div class="ap">
+            <div class="ap-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3 2.7-5 6-5s6 2 6 5"/></svg></div>
+            <h5>Patient-First Care</h5><p>Thorough consultations, clear explanations and full informed consent always.</p>
+          </div>
+          <div class="ap">
+            <div class="ap-icon"><svg viewBox="0 0 16 16"><path d="M8 2L10 6.5H15L11 9.5L12.5 14L8 11.5L3.5 14L5 9.5L1 6.5H6Z"/></svg></div>
+            <h5>Trusted in Greater Noida</h5><p>Conveniently located at ACE Platinum, Zeta I — serving the community.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCEDURES -->
+<section id="procedures">
+  <div class="si">
+    <div class="proc-intro">
+      <div>
+        <div class="eyebrow" style="--teal:rgba(26,143,154,.8)"><span style="color:rgba(26,143,154,.85)">Surgical Expertise</span></div>
+        <h2 class="sec-title inv">Our <em>Procedures</em></h2>
+      </div>
+      <a href="tel:08510975444" class="btn-primary">Book Consultation →</a>
+    </div>
+    <div class="proc-grid">
+
+      <div class="proc-card fu">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="6" ry="9"/><path d="M6 12h12"/><path d="M12 3a6 6 0 016 6v6a6 6 0 01-12 0V9a6 6 0 016-6z" opacity=".3"/></svg>
+        </div>
+        <h3>Laparoscopic Cholecystectomy</h3>
+        <p>Keyhole removal of the gallbladder for gallstones and gallbladder disease — same-day or overnight procedure with minimal scarring and rapid recovery.</p>
+        <span class="proc-tag">Most Common</span>
+      </div>
+
+      <div class="proc-card fu d1">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 5 C8 5 5 8 5 12 C5 16 8 19 12 19 C16 19 19 16 19 12"/><path d="M15 5 L19 5 L19 9"/><path d="M19 5L12 12"/></svg>
+        </div>
+        <h3>Laparoscopic Appendectomy</h3>
+        <p>Minimally invasive removal of an inflamed appendix — gold standard approach with three small incisions, minimal pain and early discharge.</p>
+        <span class="proc-tag">Minimally Invasive</span>
+      </div>
+
+      <div class="proc-card fu d2">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M5 12 C5 12 5 8 9 8 C13 8 11 16 15 16 C19 16 19 12 19 12"/><path d="M9 8 C9 8 7 5 10 3"/><path d="M15 16 C15 16 17 19 14 21"/></svg>
+        </div>
+        <h3>Hernia Repair</h3>
+        <p>Laparoscopic and open repair of inguinal, umbilical, incisional and hiatal hernias using mesh — low recurrence, minimal discomfort, fast recovery.</p>
+        <span class="proc-tag">Laparoscopic & Open</span>
+      </div>
+
+      <div class="proc-card fu">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 3 L12 21"/><path d="M9 6 C9 6 5 9 6 13 C7 17 12 18 12 18"/><path d="M15 6 C15 6 19 9 18 13 C17 17 12 18 12 18"/></svg>
+        </div>
+        <h3>Piles, Fissure &amp; Fistula</h3>
+        <p>Advanced surgical management of haemorrhoids, anal fissures and fistula-in-ano including laser-assisted and minimally invasive techniques.</p>
+        <span class="proc-tag">Laser Available</span>
+      </div>
+
+      <div class="proc-card fu d1">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 4 C9.5 4 8 6 8 8 C8 10.5 9.5 11.5 12 11.5 C14.5 11.5 16 10.5 16 8 C16 6 14.5 4 12 4Z"/><path d="M8 11.5 L6 20 M16 11.5 L18 20 M10 20 L14 20"/><path d="M10 11.5 L14 11.5"/></svg>
+        </div>
+        <h3>Thyroid &amp; Breast Surgery</h3>
+        <p>Thyroidectomy for goitre and thyroid tumours; breast lump excision and mastectomy procedures performed with precision and aesthetic care.</p>
+        <span class="proc-tag">Oncology</span>
+      </div>
+
+      <div class="proc-card fu d2">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 8 C4 8 4 5 8 5 L16 5 C20 5 20 8 20 8 L20 16 C20 20 16 20 16 20 L8 20 C4 20 4 16 4 16 Z"/><path d="M9 12 L11 14 L15 10"/></svg>
+        </div>
+        <h3>Abdominal &amp; Trauma Surgery</h3>
+        <p>Emergency and elective abdominal surgeries including bowel resection, adhesiolysis, exploratory laparotomy and management of abdominal trauma.</p>
+        <span class="proc-tag">Emergency Available</span>
+      </div>
+
+      <div class="proc-card fu">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 12 C3 7 7.5 4 12 4 C16.5 4 21 7 21 12 C21 17 16.5 20 12 20 C7.5 20 3 17 3 12Z"/><path d="M12 8 L12 12 L15 14"/><path d="M8 12 L12 12"/></svg>
+        </div>
+        <h3>Cyst &amp; Lipoma Excision</h3>
+        <p>Surgical removal of sebaceous cysts, lipomas, dermoid cysts and other benign soft tissue swellings — clean, scar-minimising technique.</p>
+        <span class="proc-tag">Minor Surgery</span>
+      </div>
+
+      <div class="proc-card fu d1">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M5 18L14 5"/><path d="M14 5L17 8"/><path d="M10 12L12 10"/><line x1="19" y1="4" x2="21" y2="2"/></svg>
+        </div>
+        <h3>Diagnostic Laparoscopy</h3>
+        <p>Minimally invasive camera-guided exploration of the abdomen to diagnose unexplained abdominal pain, chronic conditions and surgical planning.</p>
+        <span class="proc-tag">Diagnostic</span>
+      </div>
+
+      <div class="proc-card fu d2">
+        <div class="proc-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-4"/><rect x="9" y="1" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+        </div>
+        <h3>Pre &amp; Post-Op Consultations</h3>
+        <p>Thorough pre-operative assessment, surgical planning and post-operative follow-up to ensure a smooth, safe and informed surgical journey.</p>
+        <span class="proc-tag">Comprehensive</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS -->
+<section id="conditions">
+  <div class="si">
+    <div class="cond-intro">
+      <div class="eyebrow"><span>Conditions Treated</span></div>
+      <h2 class="sec-title">What We <em>Treat</em></h2>
+    </div>
+    <div class="cond-grid">
+      <div class="cond-pill fu"><div class="cp-icon"><svg viewBox="0 0 13 13"><ellipse cx="6.5" cy="6.5" rx="4" ry="6"/><line x1="2.5" y1="6.5" x2="10.5" y2="6.5"/></svg></div><span>Gallstones &amp; Gallbladder Disease</span></div>
+      <div class="cond-pill fu d1"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M6.5 2C4.3 2 3 3.8 3 6C3 8.5 4.5 10 6.5 10"/><path d="M8 3L11 5L8 7"/></svg></div><span>Acute Appendicitis</span></div>
+      <div class="cond-pill fu d2"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M3 6.5C3 4.5 4.5 3 6.5 3C8.5 3 10 4.5 10 6.5"/><circle cx="6.5" cy="9" r="2"/></svg></div><span>Inguinal &amp; Umbilical Hernia</span></div>
+      <div class="cond-pill fu d3"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M3 11V5C3 3.3 4.3 2 6.5 2S10 3.3 10 5V11"/></svg></div><span>Haemorrhoids (Piles)</span></div>
+      <div class="cond-pill fu"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M3 10L6.5 3 10 10"/><line x1="4.5" y1="8" x2="8.5" y2="8"/></svg></div><span>Anal Fissure &amp; Fistula</span></div>
+      <div class="cond-pill fu d1"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M6.5 2C5 2 4 3 4 4.5C4 6.5 5.5 7 6.5 7S9 6.5 9 4.5C9 3 8 2 6.5 2Z"/><path d="M4.5 7L3 11M8.5 7L10 11"/></svg></div><span>Thyroid Goitre &amp; Nodule</span></div>
+      <div class="cond-pill fu d2"><div class="cp-icon"><svg viewBox="0 0 13 13"><circle cx="6.5" cy="6.5" r="3.5"/><path d="M6.5 3V2M6.5 11V10M3 6.5H2M11 6.5H10"/></svg></div><span>Breast Lumps &amp; Masses</span></div>
+      <div class="cond-pill fu d3"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M2 6.5H5L6.5 4L8 9L9.5 6.5H11"/></svg></div><span>Intestinal Obstruction</span></div>
+      <div class="cond-pill fu"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M2.5 10L6.5 3 10.5 10Z"/><path d="M6.5 7V9"/><circle cx="6.5" cy="5.5" r=".7" fill="currentColor" stroke="none"/></svg></div><span>Incisional &amp; Epigastric Hernia</span></div>
+      <div class="cond-pill fu d1"><div class="cp-icon"><svg viewBox="0 0 13 13"><rect x="3" y="3" width="7" height="7" rx="1.5"/><path d="M5.5 6.5L7.5 6.5M6.5 5.5V7.5"/></svg></div><span>Sebaceous Cysts &amp; Lipomas</span></div>
+      <div class="cond-pill fu d2"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M3 5C3 3.3 4.3 2 6.5 2S10 3.3 10 5C10 7 8.5 9 6.5 10.5C4.5 9 3 7 3 5Z"/></svg></div><span>Abdominal Trauma</span></div>
+      <div class="cond-pill fu d3"><div class="cp-icon"><svg viewBox="0 0 13 13"><path d="M6.5 2V11M2 5L11 8M2 8L11 5"/></svg></div><span>Hiatal Hernia &amp; GERD Surgery</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY LAPAROSCOPIC -->
+<section id="why">
+  <div class="si">
+    <div class="why-grid">
+      <!-- Graphic -->
+      <div class="why-graphic fu">
+        <div class="wg-num">05</div>
+        <div class="why-points">
+          <div class="wp"><span class="wp-n">01</span><div><h4>3–4 Tiny Incisions</h4><p>Instead of one long cut — far less trauma to surrounding tissue.</p></div></div>
+          <div class="wp"><span class="wp-n">02</span><div><h4>Same-Day / Next-Day Discharge</h4><p>Most laparoscopic procedures allow discharge within 24 hours.</p></div></div>
+          <div class="wp"><span class="wp-n">03</span><div><h4>Dramatically Less Pain</h4><p>Significantly lower post-operative pain — fewer painkillers needed.</p></div></div>
+          <div class="wp"><span class="wp-n">04</span><div><h4>Back to Work in Days</h4><p>Return to normal activities in 3–7 days vs. 4–6 weeks for open surgery.</p></div></div>
+          <div class="wp"><span class="wp-n">05</span><div><h4>Minimal Scarring</h4><p>Tiny port-site scars barely visible after healing — better cosmetic result.</p></div></div>
+        </div>
+      </div>
+      <!-- Content -->
+      <div class="why-content fu d1">
+        <div class="eyebrow"><span>Why Laparoscopic</span></div>
+        <h2 class="sec-title">The Keyhole<br>Advantage — <em>Less Pain,<br>Faster Recovery</em></h2>
+        <br>
+        <p>Laparoscopic (keyhole) surgery uses a tiny camera and thin instruments inserted through small incisions to perform the same operations that once required large open cuts. The benefits for patients are transformative.</p>
+        <p>Dr. Lokendra Kumar is trained in advanced laparoscopic techniques, ensuring that wherever possible, you benefit from the least invasive approach with the best outcomes.</p>
+        <div class="why-checks">
+          <div class="wc-row"><div class="wc-check"><svg viewBox="0 0 11 11"><path d="M2 5.5L4.5 8L9 3"/></svg></div><span>Performed under general anaesthesia — no pain during surgery</span></div>
+          <div class="wc-row"><div class="wc-check"><svg viewBox="0 0 11 11"><path d="M2 5.5L4.5 8L9 3"/></svg></div><span>Lower risk of wound infection and complications</span></div>
+          <div class="wc-row"><div class="wc-check"><svg viewBox="0 0 11 11"><path d="M2 5.5L4.5 8L9 3"/></svg></div><span>Smaller blood loss — safer for patients of all ages</span></div>
+          <div class="wc-row"><div class="wc-check"><svg viewBox="0 0 11 11"><path d="M2 5.5L4.5 8L9 3"/></svg></div><span>Better visualisation — camera magnifies the surgical field</span></div>
+          <div class="wc-row"><div class="wc-check"><svg viewBox="0 0 11 11"><path d="M2 5.5L4.5 8L9 3"/></svg></div><span>Reduced hospital stay saves time and cost</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="si">
+    <div class="eyebrow" style="margin-bottom:.75rem"><span style="color:rgba(26,143,154,.85)">Find Us</span></div>
+    <h2 class="sec-title inv" style="margin-bottom:2.75rem">Clinic Hours &amp; <em>Location</em></h2>
+    <div class="visit-grid">
+
+      <!-- Hours -->
+      <div class="visit-block fu">
+        <h3 class="vb-title">
+          <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 6v4l3 2"/></svg>
+          Consultation Hours
+        </h3>
+        <div class="hours-group">
+          <!-- Mon–Sat -->
+          <div class="hg-row">
+            <div class="hg-days">
+              <span class="day-chip">Mon</span>
+              <span class="day-chip">Tue</span>
+              <span class="day-chip">Wed</span>
+              <span class="day-chip">Thu</span>
+              <span class="day-chip">Fri</span>
+              <span class="day-chip">Sat</span>
+            </div>
+            <div class="hg-divider"></div>
+            <div class="hg-time">
+              <div class="hg-time-main">6:00 – 8:30 PM</div>
+              <div class="hg-time-sub">Evening OPD · Walk-ins welcome</div>
+            </div>
+          </div>
+          <!-- Sunday -->
+          <div class="hg-row sunday">
+            <div class="hg-days"><span class="day-chip sun">Sun</span></div>
+            <div class="hg-divider"></div>
+            <div class="hg-time">
+              <div class="hg-time-main">11:00 AM – 1:00 PM</div>
+              <div class="hg-time-sub">Sunday morning OPD</div>
+            </div>
+          </div>
+        </div>
+        <p class="hours-note">📞 For emergency surgical consultations, call any time · Surgeries scheduled by appointment · Urgent cases prioritised</p>
+      </div>
+
+      <!-- Location + Map -->
+      <div class="visit-block fu d1">
+        <h3 class="vb-title">
+          <svg viewBox="0 0 20 20"><path d="M10 2C6.7 2 4 4.7 4 8c0 5 6 10 6 10s6-5 6-10c0-3.3-2.7-6-6-6z"/><circle cx="10" cy="8" r="2.5"/></svg>
+          Our Location
+        </h3>
+        <div class="loc-rows">
+          <div class="loc-row">
+            <svg viewBox="0 0 16 16"><path d="M8 2C5 2 2.5 4.5 2.5 7.5 2.5 11.5 8 15 8 15S13.5 11.5 13.5 7.5C13.5 4.5 11 2 8 2z"/><circle cx="8" cy="7.5" r="2"/></svg>
+            <span><strong>Shop No. 17, Commercial Complex</strong><br>ACE Platinum, Sector Zeta I<br>Greater Noida, Uttar Pradesh 201310</span>
+          </div>
+          <div class="loc-row">
+            <svg viewBox="0 0 16 16"><path d="M2 3a.8.8 0 01.8-.8h1.4a.8.8 0 01.79.67l.5 3a.8.8 0 01-.43.85l-1.1.55a7.5 7.5 0 003.95 3.95l.55-1.1a.8.8 0 01.85-.43l3 .5a.8.8 0 01.67.79V12a.8.8 0 01-.8.8H11C5.5 12.8 2.2 9.5 2 4z"/></svg>
+            <span><a href="tel:08510975444">085109 75444</a></span>
+          </div>
+          <div class="loc-row">
+            <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
+            <span>Mon–Sat: 6–8:30 PM &nbsp;·&nbsp; Sun: 11 AM–1 PM</span>
+          </div>
+        </div>
+
+        <!-- Rich Map -->
+        <a href="https://maps.google.com/?q=Shop+17+ACE+Platinum+Zeta+I+Greater+Noida+201310" target="_blank" class="map-card">
+          <svg viewBox="0 0 480 195" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0f2334"/>
+                <stop offset="100%" stop-color="#1e3a50"/>
+              </linearGradient>
+              <filter id="mPin"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="rgba(14,107,116,0.5)"/></filter>
+              <filter id="mCard"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="rgba(0,0,0,0.5)"/></filter>
+            </defs>
+            <rect width="480" height="195" fill="url(#mBg)"/>
+            <!-- Grid -->
+            <g stroke="rgba(14,107,116,0.1)" stroke-width="0.8">
+              <line x1="0" y1="48" x2="480" y2="48"/><line x1="0" y1="96" x2="480" y2="96"/>
+              <line x1="0" y1="144" x2="480" y2="144"/>
+              <line x1="80" y1="0" x2="80" y2="195"/><line x1="200" y1="0" x2="200" y2="195"/>
+              <line x1="320" y1="0" x2="320" y2="195"/><line x1="420" y1="0" x2="420" y2="195"/>
+            </g>
+            <!-- Main road horizontal -->
+            <rect x="0" y="84" width="480" height="24" fill="rgba(14,107,116,0.1)"/>
+            <rect x="0" y="88" width="480" height="16" fill="rgba(14,107,116,0.07)"/>
+            <line x1="0" y1="96" x2="480" y2="96" stroke="rgba(14,107,116,0.25)" stroke-width="1" stroke-dasharray="15,10"/>
+            <text x="28" y="103" font-family="Nunito Sans,sans-serif" font-size="7" fill="rgba(14,107,116,0.55)" letter-spacing="0.1em">ZETA I SECTOR ROAD</text>
+            <!-- Vertical road -->
+            <rect x="216" y="0" width="20" height="195" fill="rgba(14,107,116,0.08)"/>
+            <line x1="226" y1="0" x2="226" y2="195" stroke="rgba(14,107,116,0.18)" stroke-width="1" stroke-dasharray="12,8"/>
+            <!-- City blocks -->
+            <rect x="10" y="10" width="90" height="62" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="18" y="17" width="30" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="54" y="17" width="36" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="18" y="45" width="64" height="18" rx="2" fill="rgba(255,255,255,.03)"/>
+            <rect x="244" y="10" width="68" height="62" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="252" y="17" width="22" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="280" y="17" width="24" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="252" y="45" width="52" height="18" rx="2" fill="rgba(255,255,255,.03)"/>
+            <rect x="330" y="10" width="80" height="62" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="340" y="17" width="26" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="372" y="17" width="26" height="22" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="340" y="45" width="56" height="18" rx="2" fill="rgba(255,255,255,.03)"/>
+            <!-- Blocks below road -->
+            <rect x="10" y="116" width="90" height="66" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="18" y="124" width="34" height="24" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="58" y="124" width="32" height="24" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="244" y="116" width="68" height="66" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="252" y="124" width="52" height="24" rx="2" fill="rgba(255,255,255,.05)"/>
+            <rect x="330" y="116" width="80" height="66" rx="4" fill="rgba(255,255,255,.03)" stroke="rgba(14,107,116,.1)" stroke-width=".8"/>
+            <rect x="340" y="124" width="58" height="24" rx="2" fill="rgba(255,255,255,.05)"/>
+            <!-- ACE Platinum highlight -->
+            <rect x="108" y="14" width="88" height="58" rx="4" fill="rgba(14,107,116,.18)" stroke="rgba(14,107,116,.55)" stroke-width="1.5"/>
+            <text x="152" y="40" font-family="Nunito Sans,sans-serif" font-size="7" fill="rgba(26,143,154,.95)" text-anchor="middle" font-weight="700">ACE</text>
+            <text x="152" y="51" font-family="Nunito Sans,sans-serif" font-size="7" fill="rgba(26,143,154,.95)" text-anchor="middle" font-weight="700">PLATINUM</text>
+            <text x="152" y="63" font-family="Nunito Sans,sans-serif" font-size="6" fill="rgba(26,143,154,.6)" text-anchor="middle">Commercial Complex</text>
+            <!-- Street label -->
+            <text x="152" y="82" font-family="Nunito Sans,sans-serif" font-size="6.5" fill="rgba(14,107,116,.55)" text-anchor="middle" letter-spacing=".06em">ACE PLATINUM ROAD</text>
+            <!-- Animated Pin -->
+            <g filter="url(#mPin)" transform="translate(152,6)">
+              <path d="M0 0C-9 0-9 14 0 24C9 14 9 0 0 0Z" fill="#0e6b74"/>
+              <circle cx="0" cy="10" r="5.5" fill="white"/>
+              <path d="M-2 10L-.5 12L3 7.5" stroke="#0e6b74" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              <circle cx="0" cy="24" r="4" fill="rgba(14,107,116,0.25)" stroke="rgba(14,107,116,0.5)" stroke-width="1">
+                <animate attributeName="r" values="4;10;4" dur="2s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+              </circle>
+            </g>
+            <!-- Info bubble -->
+            <g filter="url(#mCard)">
+              <rect x="172" y="10" width="140" height="60" rx="7" fill="#0f2334" stroke="rgba(14,107,116,0.4)" stroke-width="1"/>
+              <polygon points="172,32 158,39 172,46" fill="#0f2334" stroke="rgba(14,107,116,0.4)" stroke-width="1"/>
+              <text x="182" y="27" font-family="Libre Baskerville,serif" font-size="9.5" fill="white" font-weight="700">Swastik Clinic</text>
+              <text x="182" y="39" font-family="Nunito Sans,sans-serif" font-size="7.5" fill="rgba(14,107,116,.9)" font-weight="700">Dr. Lokendra Kumar</text>
+              <text x="182" y="50" font-family="Nunito Sans,sans-serif" font-size="7" fill="rgba(255,255,255,.4)">Shop 17, ACE Platinum, Zeta I</text>
+              <text x="182" y="62" font-family="sans-serif" font-size="8" fill="#d97706">★★★★★</text>
+              <text x="222" y="62" font-family="Nunito Sans,sans-serif" font-size="7" fill="rgba(255,255,255,.4)"> 4.9</text>
+            </g>
+            <!-- Hours pill -->
+            <rect x="340" y="120" width="126" height="26" rx="5" fill="rgba(14,107,116,0.15)" stroke="rgba(14,107,116,0.4)" stroke-width="1"/>
+            <circle cx="352" cy="133" r="4" fill="#1a8f9a">
+              <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+            </circle>
+            <text x="361" y="137" font-family="Nunito Sans,sans-serif" font-size="8" fill="rgba(26,143,154,.9)" font-weight="700">6–8:30 PM Daily</text>
+            <!-- Compass -->
+            <g transform="translate(448,162)">
+              <circle cx="0" cy="0" r="13" fill="rgba(15,35,52,.9)" stroke="rgba(14,107,116,0.3)" stroke-width="1"/>
+              <polygon points="0,-9 2.5,-2 0,-4 -2.5,-2" fill="#0e6b74"/>
+              <polygon points="0,9 2.5,2 0,4 -2.5,2" fill="rgba(255,255,255,0.25)"/>
+              <text x="0" y="-11" font-family="Nunito Sans,sans-serif" font-size="7" fill="#1a8f9a" text-anchor="middle" font-weight="700">N</text>
+            </g>
+            <!-- Scale bar -->
+            <g transform="translate(14,179)">
+              <line x1="0" y1="0" x2="36" y2="0" stroke="rgba(14,107,116,0.5)" stroke-width="1.2"/>
+              <line x1="0" y1="-3" x2="0" y2="3" stroke="rgba(14,107,116,0.5)" stroke-width="1.2"/>
+              <line x1="36" y1="-3" x2="36" y2="3" stroke="rgba(14,107,116,0.5)" stroke-width="1.2"/>
+              <text x="18" y="-5" font-family="Nunito Sans,sans-serif" font-size="6.5" fill="rgba(14,107,116,0.6)" text-anchor="middle">200m</text>
+            </g>
+          </svg>
+          <div class="map-footer">
+            <span>
+              <svg viewBox="0 0 20 20"><path d="M10 2C6.7 2 4 4.7 4 8c0 5 6 10 6 10s6-5 6-10c0-3.3-2.7-6-6-6z"/><circle cx="10" cy="8" r="2.5"/></svg>
+              Get Directions — Google Maps
+            </span>
+            <em>Open in Maps →</em>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="si">
+    <div class="testi-head">
+      <div class="eyebrow"><span>Patient Reviews</span></div>
+      <h2 class="sec-title">What Patients <em>Say</em></h2>
+    </div>
+    <div class="testi-grid">
+
+      <div class="tc fu">
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p>I had my gallbladder removed laparoscopically by Dr. Lokendra. The procedure was seamless, I was discharged the very next day and back to work in a week. Absolutely brilliant surgeon — calm, skilled and reassuring.</p>
+        <div class="tc-author">
+          <div class="tc-av">A</div>
+          <div>
+            <div class="tc-name">Amit Saxena</div>
+            <div class="tc-loc">Zeta I, Greater Noida</div>
+            <span class="tc-tag">Cholecystectomy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tc fu d1">
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p>Struggled with piles for years before finally consulting Dr. Kumar. He explained the procedure clearly, performed a minimally invasive surgery and I recovered completely within two weeks. Wish I had come sooner!</p>
+        <div class="tc-author">
+          <div class="tc-av">M</div>
+          <div>
+            <div class="tc-name">Meena Gupta</div>
+            <div class="tc-loc">Greater Noida West</div>
+            <span class="tc-tag">Piles Surgery</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tc fu d2">
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p>Dr. Lokendra operated on my hernia with a laparoscopic approach. Very little pain post-surgery, small scars and I was walking normally the next day. The clinic is clean, the staff are kind and the doctor is exceptional.</p>
+        <div class="tc-author">
+          <div class="tc-av">V</div>
+          <div>
+            <div class="tc-name">Vinod Sharma</div>
+            <div class="tc-loc">ACE City, Greater Noida</div>
+            <span class="tc-tag">Hernia Repair</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-in fu">
+    <h2>Need a Surgical<br>Consultation?</h2>
+    <p>Call Swastik Clinic today to speak with Dr. Lokendra Kumar or book your consultation. Evening OPD 6–8:30 PM daily, Sunday 11 AM–1 PM.</p>
+    <div class="cta-btns">
+      <a href="tel:08510975444" class="btn-white">
+        <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+        085109 75444
+      </a>
+      <a href="https://wa.me/918510975444?text=Hello%20Dr.%20Lokendra%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Swastik%20Clinic." target="_blank" class="btn-outline-w">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-in">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="fb-logo">
+          <div class="fb-mark">
+            <svg viewBox="0 0 24 24"><path d="M5 19L14 6"/><path d="M14 6L17 9"/><line x1="18" y1="5" x2="20" y2="3"/><path d="M11 9L7 13"/></svg>
+          </div>
+          <div>
+            <div class="fb-n">Swastik Clinic</div>
+            <div class="fb-s">Dr. Lokendra Kumar</div>
+          </div>
+        </div>
+        <p>General &amp; Laparoscopic Surgeon at ACE Platinum, Zeta I, Greater Noida. Evening OPD 6–8:30 PM daily. Sunday 11 AM–1 PM.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Dr. Kumar</a></li>
+          <li><a href="#procedures">Surgical Procedures</a></li>
+          <li><a href="#conditions">Conditions Treated</a></li>
+          <li><a href="#visit">Visit &amp; Hours</a></li>
+          <li><a href="#testimonials">Patient Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="fci"><svg viewBox="0 0 14 14"><path d="M7 1.5C4.5 1.5 2 4 2 6.5 2 10 7 13 7 13S12 10 12 6.5C12 4 9.5 1.5 7 1.5z"/><circle cx="7" cy="6.5" r="1.8"/></svg><span>Shop No. 17, ACE Platinum<br>Zeta I, Greater Noida, UP 201310</span></div>
+        <div class="fci"><svg viewBox="0 0 14 14"><path d="M2 2.5a.6.6 0 01.6-.6h1.3a.6.6 0 01.59.5l.45 2.7a.6.6 0 01-.33.64l-.83.41a6.6 6.6 0 003.32 3.32l.41-.83a.6.6 0 01.64-.33l2.7.45a.6.6 0 01.5.59V10a.6.6 0 01-.6.6H9.5C5.36 10.6 2.4 7.64 2 3.5z"/></svg><span>085109 75444</span></div>
+        <div class="fci"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5"/><path d="M7 4.5V7l2 1.5"/></svg><span>Mon–Sat: 6:00–8:30 PM<br>Sunday: 11:00 AM–1:00 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <p>© 2025 Swastik Clinic · Dr. Lokendra Kumar · Shop 17, ACE Platinum, Zeta I, Greater Noida, UP 201310</p>
+      <p>Greater Noida · 085109 75444</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-btns">
+  <a href="tel:08510975444" class="fb-btn fbc-call">
+    <svg viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+    085109 75444
+  </a>
+  <a href="https://wa.me/918510975444?text=Hello%20Dr.%20Lokendra%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Swastik%20Clinic." target="_blank" class="fb-btn fbc-wa">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+function toggleMenu(){ document.getElementById('navLinks').classList.toggle('open'); }
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('vis'); });
+},{ threshold:0.08 });
+document.querySelectorAll('.fu').forEach(el=>obs.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
